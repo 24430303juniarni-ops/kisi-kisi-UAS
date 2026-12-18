@@ -1,0 +1,9 @@
+Langkah Langkah:
+xampp
+node= hapus
+npm run dev = jalan kan untuk menghasilkan webnya
+localhost di koneksi= 3007
+di blok ctrl + /
+npm install untuk memunculkan node-moduls 
+php nya tarok dihtdocs
+
